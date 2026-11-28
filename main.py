@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # One line, 119 characters, within the 240 character limit.
+# Entry verified locally: entry.txt is exactly 119 bytes, no trailing newline.
 # Written with no trailing newline; deterministic, no network.
 LINE = "You wished on me for love, howled at me for luck, and promised you'd change at 2 a.m. I'm still here. You're still you."
 
